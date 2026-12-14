@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T17:10:12.579122Z",
-    "generated_date": "2026-12-13",
+    "generated_at": "2026-12-14T18:44:24.001842Z",
+    "generated_date": "2026-12-14",
     "territory": "Communauté d'agglomération du Pays de Saint-Omer (CAPSO)",
     "epci_code": "200069037",
     "version": "1.0"
@@ -14,7 +14,7 @@
       "libelle": "Taux de chômage CAPSO"
     },
     "creations": {
-      "valeur": 1,
+      "valeur": 2,
       "unite": "entreprises",
       "evolution_pct": 8.2,
       "libelle": "Créations d'entreprises (12 mois)"
@@ -140,12 +140,12 @@
       "6": 0,
       "7": 0,
       "8": 0,
-      "9": 0,
+      "9": 1,
       "10": 0,
       "11": 0,
       "12": 0
     },
-    "total_annee": 1,
+    "total_annee": 2,
     "historique": {
       "2022": [
         68,
